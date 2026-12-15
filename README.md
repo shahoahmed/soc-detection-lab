@@ -20,7 +20,7 @@ The lab follows Eric Capuano's *So You Want to Be a SOC Analyst?* series. Credit
 ```
 [Ubuntu Attacker]                    [Windows 11 Victim]
    Sliver C2                           Sysmon + LimaCharlie EDR
-   192.168.2.129                       192.168.2.130
+   (lab IP)                            (lab IP)
         |                                     |
         |            Lab Network              |
         |_____________________________________|
@@ -37,7 +37,7 @@ Attacker VM runs on Ubuntu 22.04 (VMware Workstation); victim is Windows 11 Ente
 
 ![Network Setup](screenshots/01-network-setup.jpg)
 
-*Lab network configuration on the isolated 192.168.2.0/24 subnet*
+*Lab network configuration on an isolated lab subnet*
 
 ---
 
@@ -193,8 +193,8 @@ soc-detection-lab/
 
 ## Lab Setup
 
-- Attacker: Ubuntu 22.04 running the Sliver C2 server (`192.168.2.129`)
-- Victim: Windows 11 Enterprise with Sysmon and the LimaCharlie sensor (`192.168.2.130`)
+- Attacker: Ubuntu 22.04 running the Sliver C2 server
+- Victim: Windows 11 Enterprise with Sysmon and the LimaCharlie sensor
 - Implant: `WEIRD_BASEBALL.exe`, delivered and executed from the C2 server
 - Network: isolated lab subnet, no internet exposure during the attack
 
@@ -206,7 +206,7 @@ These are my most recent completed labs. Each one was built hands-on, documented
 
 Check them out and if you are just as passionate and curious about this field as I am, connect with me on LinkedIn. Always open to meeting like-minded people in the security community.
 
-- [AI-Augmented AD Identity Attack Detection Lab](https://github.com/shahoahmed/ad-identity-attack-detection-lab) - Custom Elastic SIEM detection rules, Python ML alert scoring, and local LLM triage via Ollama
+- [Analyst over the Agent](https://github.com/shahoahmed/analyst-over-the-agent) - Testing local LLM alert triage against a real Kerberoasting attack
 - [SOC Detection & Incident Response Lab](https://github.com/shahoahmed/soc-detection-lab) - LimaCharlie EDR detection and full incident triage of a live LSASS credential-theft attack
 - [Pi-hole Network DNS Lab](https://github.com/shahoahmed/pihole-network-dns-lab) - Self-hosted network-wide ad blocking with DNS-level threat filtering across all home devices
 
