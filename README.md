@@ -200,6 +200,12 @@ soc-detection-lab/
 
 ---
 
+## OPSEC Lesson
+
+The first version of this README showed the lab's private IP addresses. I replaced them with generic labels. They are still visible in the network setup screenshot and in the early commits. They are private addresses that cannot be reached from the internet, but I check for this before publishing now.
+
+---
+
 ## Portfolio Labs
 
 These are my most recent completed labs. Each one was built hands-on, documented end to end, and grounded in real-world attacker techniques. I learned something new in every single one and the full process is here for you to see.
@@ -207,6 +213,7 @@ These are my most recent completed labs. Each one was built hands-on, documented
 Check them out and if you are just as passionate and curious about this field as I am, connect with me on LinkedIn. Always open to meeting like-minded people in the security community.
 
 - [Analyst over the Agent](https://github.com/shahoahmed/analyst-over-the-agent) - Testing local LLM alert triage against a real Kerberoasting attack
+- [AI-Augmented AD Identity Attack Detection Lab](https://github.com/shahoahmed/ad-identity-attack-detection-lab) - Custom Elastic SIEM detection rules, Python ML alert scoring, and local LLM triage
 - [SOC Detection & Incident Response Lab](https://github.com/shahoahmed/soc-detection-lab) - LimaCharlie EDR detection and full incident triage of a live LSASS credential-theft attack
 - [Pi-hole Network DNS Lab](https://github.com/shahoahmed/pihole-network-dns-lab) - Self-hosted network-wide ad blocking with DNS-level threat filtering across all home devices
 
